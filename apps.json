@@ -38,17 +38,17 @@
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "type": "1",
-      "version": "2.0.8",
-      "versionDate": "2026-12-03T17:02:50+00:00",
-      "versionDescription": "DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化\n\n包为未签名 IPA，需要自行签名安装。\n\n播放\n- 修复长视频拖动进度条后可能卡住、不继续播放的问题。\n- 关闭听书模式时，退出 App 会立即停止推荐页直播卡的播放，不再继续留声。\n- 沉浸模式播放时隐藏状态栏和操作界面，暂停后恢复；刷到直播卡时保持沉浸，并保留进入直播间的按钮。\n- 环境光改用画面边缘实时延展，减少黑边带来的突兀感。\n\n喜欢与私信\n- 点赞以服务端确认为准；成功后同步红心与「我的喜欢」，刚取消的作品不会被尚未同步的旧列表加回来。\n- 从私信打开作品时，点击作者头像可进入主页。\n\n设置\n- 换成更清晰的分组布局和图标样式。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。",
+      "version": "2.1.0",
+      "versionDate": "2026-12-05T20:20:03+00:00",
+      "versionDescription": "抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为未签名 IPA，需要自行签名安装。\n\n更名\n- DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n- 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n播放\n- 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n私信\n- 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，官网 oneduo.app 是长期固定入口。",
       "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "lock": "0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/81199000/DouDuo/main/docs/brand/app-icon.png",
       "tintColor": "FE2C55",
-      "size": 22076053
+      "size": 22087393
     }
   ],
   "news": []
